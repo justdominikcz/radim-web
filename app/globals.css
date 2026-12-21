@@ -43,3 +43,9 @@ body{color:#eef2f7}
 .circleWrap{display:grid;place-items:center;padding:12px}.circle{width:112px;height:112px;border-radius:50%;border:12px solid #263445;border-top-color:var(--gold);border-right-color:#536984;transform:rotate(-30deg);box-shadow:0 0 24px rgba(213,169,40,.07)}.centerLine{margin:9px auto 0;width:44%}.smallLine{width:27%;background:#222c38}
 @media(max-width:850px){.rail{width:64px}.canvas{padding-top:26px}.hero{height:190px}.heroOrnament{right:-55px}.lowerGrid{grid-template-columns:1fr}.sidePanel{min-height:210px}}
 @media(max-width:560px){.rail{width:56px;padding-top:16px}.railIcon{width:38px;height:38px}.railIcon.active:before{left:-9px}.topbar{height:62px;padding:0 16px}.searchShape{width:36px}.searchShape:before{left:11px}.searchShape:after{left:22px}.topActions{gap:12px}.canvas{padding:20px 14px 40px}.hero{height:160px;padding:22px;gap:16px}.heroMark{width:48px;height:48px}.heroMark span{width:18px;height:18px}.heroLines{width:150px}.heroOrnament{width:130px;height:130px;right:-60px}.featureGrid{grid-template-columns:1fr;gap:12px}.featureCard{height:112px}.sectionHead{margin:25px 0 14px}.panel{padding:17px}.lowerGrid{gap:12px}}
+
+.mark{overflow:hidden;padding:0;border-color:rgba(213,169,40,.35)}
+.mark img{width:100%;height:100%;display:block;object-fit:cover;border-radius:10px}
+.hero{align-items:center}
+.heroLogo{position:relative;z-index:1;width:178px;height:178px;object-fit:contain;flex:0 0 auto;filter:drop-shadow(0 10px 24px rgba(0,0,0,.32))}
+@media(max-width:560px){.heroLogo{width:112px;height:112px}.hero{gap:12px}.heroLines{width:110px}}
