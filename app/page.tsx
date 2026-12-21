@@ -2,7 +2,7 @@ export default function Home() {
   return (
     <main className="shell">
       <aside className="rail">
-        <div className="mark"><span /></div>
+        <div className="mark"><img src="/radim-logo.webp" alt="" /></div>
         <div className="railGroup">
           <div className="railIcon active"><i className="gridIcon" /></div>
           <div className="railIcon"><i className="bookIcon" /></div>
@@ -25,7 +25,7 @@ export default function Home() {
         <div className="canvas">
           <div className="hero">
             <div className="heroGlow" />
-            <div className="heroMark"><span /></div>
+            <img className="heroLogo" src="/radim-logo.webp" alt="" />
             <div className="heroLines"><b /><i /><i /></div>
             <div className="heroOrnament" />
           </div>
