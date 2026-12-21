@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+:root{color-scheme:dark;--bg:#090b0f;--panel:#11151c;--panel2:#151b24;--line:#222a35;--muted:#758194;--gold:#d5a928;--blue:#263d5a}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%;background:var(--bg);font-family:Inter,Arial,sans-serif}
+body{color:#eef2f7}
+.shell{min-height:100vh;display:flex;background:radial-gradient(ellipse at 75% -15%,rgba(36,58,86,.23),transparent 42%),var(--bg)}
+.rail{width:78px;min-height:100vh;border-right:1px solid #202630;background:#0c0f14;display:flex;align-items:center;flex-direction:column;padding:22px 0 18px;gap:46px}
+.mark,.heroMark{width:38px;height:38px;border:1px solid rgba(213,169,40,.5);border-radius:11px;display:grid;place-items:center;position:relative;background:linear-gradient(145deg,#1d2733,#10151c);box-shadow:0 0 28px rgba(213,169,40,.08)}
+.mark span,.heroMark span{width:14px;height:14px;border:2px solid var(--gold);transform:rotate(45deg);display:block}
+.railGroup,.railBottom{display:flex;flex-direction:column;align-items:center;gap:17px}
+.railBottom{margin-top:auto}
+.railIcon{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;color:#687487;position:relative}
+.railIcon.active{background:rgba(213,169,40,.11);box-shadow:inset 0 0 0 1px rgba(213,169,40,.16)}
+.railIcon.active:before{content:"";position:absolute;left:-18px;width:3px;height:19px;border-radius:0 3px 3px 0;background:var(--gold)}
+.railIcon i{display:block;width:17px;height:17px;position:relative;opacity:.8}
+.gridIcon{background:linear-gradient(90deg,currentColor 42%,transparent 42% 57%,currentColor 57%),linear-gradient(currentColor 42%,transparent 42% 57%,currentColor 57%);background-size:100% 100%}
+.bookIcon{border:1.5px solid currentColor;border-radius:3px}.bookIcon:after{content:"";position:absolute;left:7px;top:0;height:100%;border-left:1px solid currentColor}
+.fileIcon{border:1.5px solid currentColor;border-radius:3px;width:13px!important;height:16px!important}.fileIcon:after{content:"";position:absolute;left:3px;right:3px;top:5px;border-top:1px solid currentColor;box-shadow:0 4px currentColor}
+.shieldIcon{border:1.5px solid currentColor;clip-path:polygon(50% 0,95% 17%,87% 68%,50% 100%,13% 68%,5% 17%)}
+.usersIcon:before,.usersIcon:after{content:"";position:absolute;border:1.5px solid currentColor;border-radius:50%;width:6px;height:6px;top:0;left:5px}.usersIcon:after{left:12px;top:3px}.usersIcon{border-bottom:1.5px solid currentColor;border-radius:50%}
+.settingsIcon{border:1.5px dotted currentColor;border-radius:50%}
+.avatar{width:30px;height:30px;border-radius:50%;background:linear-gradient(145deg,#39485b,#171e29);border:1px solid #465365}
+.workspace{flex:1;min-width:0}
+.topbar{height:78px;border-bottom:1px solid #202630;display:flex;align-items:center;justify-content:space-between;padding:0 clamp(22px,4vw,64px);background:rgba(12,15,20,.72)}
+.crumb{display:flex;align-items:center;gap:12px}.crumbDot{width:9px;height:9px;border-radius:50%;background:var(--gold);box-shadow:0 0 14px rgba(213,169,40,.5)}.crumbLine{width:112px;height:7px;border-radius:8px;background:#29313d}
+.topActions{display:flex;align-items:center;gap:20px}.searchShape{width:132px;height:34px;border:1px solid #28313d;border-radius:8px;background:#11161e;position:relative}.searchShape:before{content:"";position:absolute;left:12px;top:9px;width:11px;height:11px;border:1.5px solid #657286;border-radius:50%}.searchShape:after{content:"";position:absolute;left:23px;top:21px;width:6px;border-top:1.5px solid #657286;transform:rotate(45deg)}.userShape{width:34px;height:34px;border-radius:50%;border:1px solid #354153;background:linear-gradient(145deg,#27374b,#111720)}
+.canvas{max-width:1440px;margin:0 auto;padding:42px clamp(22px,4vw,64px) 70px}
+.hero{height:230px;border:1px solid #29313d;border-radius:18px;background:linear-gradient(112deg,#151c26 0%,#111821 48%,#172333 100%);position:relative;overflow:hidden;display:flex;align-items:center;padding:38px 46px;gap:27px}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(213,169,40,.035),transparent 42%),repeating-linear-gradient(135deg,transparent 0 22px,rgba(255,255,255,.012) 23px 24px)}
+.heroGlow{position:absolute;width:420px;height:420px;border-radius:50%;right:12%;top:-280px;background:rgba(57,92,135,.22);filter:blur(40px)}
+.heroMark{width:66px;height:66px;border-radius:17px;z-index:1}.heroMark span{width:24px;height:24px;border-width:3px}
+.heroLines{z-index:1;display:flex;flex-direction:column;gap:12px;width:260px}.heroLines b{height:13px;width:72%;border-radius:10px;background:#d5a928;opacity:.8}.heroLines i{height:7px;width:100%;border-radius:10px;background:#647184;opacity:.55}.heroLines i:last-child{width:58%;opacity:.3}
+.heroOrnament{position:absolute;right:8%;width:210px;height:210px;border:1px solid rgba(213,169,40,.16);border-radius:50%;box-shadow:0 0 0 22px rgba(213,169,40,.025),0 0 0 44px rgba(213,169,40,.02)}
+.heroOrnament:before,.heroOrnament:after{content:"";position:absolute;inset:28px;border:1px solid rgba(213,169,40,.13);transform:rotate(45deg)}.heroOrnament:after{inset:55px;transform:rotate(0deg)}
+.sectionHead{display:flex;justify-content:space-between;align-items:center;margin:38px 0 18px}.sectionHead span{width:145px;height:9px;border-radius:8px;background:#394454}.sectionHead i{width:65px;height:7px;border-radius:8px;background:#222b37}
+.featureGrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.featureCard,.panel{border:1px solid var(--line);border-radius:14px;background:linear-gradient(145deg,#141a23,#10151c);box-shadow:0 12px 30px rgba(0,0,0,.12)}
+.featureCard{height:148px;padding:22px;display:flex;flex-direction:column;justify-content:flex-end;gap:11px;position:relative;overflow:hidden}.featureCard:after{content:"";position:absolute;right:-30px;top:-50px;width:125px;height:125px;border-radius:50%;background:rgba(213,169,40,.035)}
+.cardIcon{position:absolute;top:22px;left:22px;width:31px;height:31px;border:1px solid rgba(213,169,40,.35);border-radius:9px;background:rgba(213,169,40,.07)}.cardIcon:after{content:"";position:absolute;inset:9px;border:1px solid var(--gold);transform:rotate(45deg);opacity:.7}
+.line{height:7px;border-radius:8px;background:#35404e}.line.wide{width:52%}.line.short{width:29%;background:#252f3c}
+.lowerGrid{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(260px,1fr);gap:18px;margin-top:18px}.panel{min-height:260px;padding:22px}.panelHead{display:flex;align-items:center;justify-content:space-between;margin-bottom:22px}.panelHead span{width:112px;height:8px;border-radius:8px;background:#3a4656}.panelHead i{width:35px;height:6px;border-radius:8px;background:#252f3c}
+.rowSkeleton{height:39px;border-top:1px solid #222b36;display:flex;align-items:center;gap:14px}.rowSkeleton b{width:22px;height:22px;border-radius:7px;background:#202b38;border:1px solid #344153}.rowSkeleton span{height:6px;width:38%;border-radius:8px;background:#303b49}.rowSkeleton i{height:6px;width:16%;border-radius:8px;background:#222c38;margin-left:auto}
+.circleWrap{display:grid;place-items:center;padding:12px}.circle{width:112px;height:112px;border-radius:50%;border:12px solid #263445;border-top-color:var(--gold);border-right-color:#536984;transform:rotate(-30deg);box-shadow:0 0 24px rgba(213,169,40,.07)}.centerLine{margin:9px auto 0;width:44%}.smallLine{width:27%;background:#222c38}
+@media(max-width:850px){.rail{width:64px}.canvas{padding-top:26px}.hero{height:190px}.heroOrnament{right:-55px}.lowerGrid{grid-template-columns:1fr}.sidePanel{min-height:210px}}
+@media(max-width:560px){.rail{width:56px;padding-top:16px}.railIcon{width:38px;height:38px}.railIcon.active:before{left:-9px}.topbar{height:62px;padding:0 16px}.searchShape{width:36px}.searchShape:before{left:11px}.searchShape:after{left:22px}.topActions{gap:12px}.canvas{padding:20px 14px 40px}.hero{height:160px;padding:22px;gap:16px}.heroMark{width:48px;height:48px}.heroMark span{width:18px;height:18px}.heroLines{width:150px}.heroOrnament{width:130px;height:130px;right:-60px}.featureGrid{grid-template-columns:1fr;gap:12px}.featureCard{height:112px}.sectionHead{margin:25px 0 14px}.panel{padding:17px}.lowerGrid{gap:12px}}
